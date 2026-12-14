@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node init && node index.js",
-    "dev": "node init && nodemon index.js",
-    "build": "node init && echo 'No build step required for this project' && exit 0"
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "build": "echo 'No build step required for this project' && exit 0"
   },
   "keywords": [],
   "author": "",
